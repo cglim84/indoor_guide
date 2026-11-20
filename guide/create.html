@@ -25,7 +25,14 @@
                 편집 과정에서 프레임을 추가하거나 삭제할 수 있다.</p>
             </p>  
             <li><strong>템플릿 기반 길 안내 생성</strong></li>
-            <p>'템플릿 생성' 버튼을 클릭하면 템플릿 기반 길 안내가 생성된다.</p>
+            <p>'템플릿 생성' 버튼을 클릭하면 템플릿 기반 길 안내가 생성된다.
+                평면도와 마커 이미지를 사전에 준비하고, 
+                편집기 화면 (4) '가이드 관리' 패널에서 첫번째 '파일 선택' 버튼을 클릭하여 다수의 이미지 파일을 선택한다.
+                평면도 이미지 파일의 이름을 'backgroundImage" 키에 대한 값으로 지정하고,
+                마커 이미지 파일의 이름을 'targetImage" 키에 대한 값으로 지정한다.
+                (예) 평면도 이미지 파일 이름이 "mirae_floorplan.png"이고, 마커 이미지 파일 이름이 "mirae_marker.png"인 경우,
+                "backgroundImage": "mirae_floorplan.png"와 "targetImage": "mirae_marker.png"를 지정한다.
+            </p>
             <li><strong>생성된 길 안내 미리 보기</strong></li>
             <p>'미리 보기' 버튼을 클릭하면 생성된 길 안내 애니메이션을 미리 볼 수 있다.</p>
             <li><strong>길 안내 데이터 초기화</strong></li>
