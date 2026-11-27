@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>AR 기반 실내 길 안내 서비스 - 타겟 이미지</title>
+    </head>
+    <script>
+        function setDPI() {
+            var dpi = window.devicePixelRatio * 96;
+            document.getElementById("dpi").innerHTML = "DPI: " + dpi.toFixed(2);
+        }
+        window.onload = setDPI;
+    </script>
+    <body>
+        <h2>앱 테스트를 위한 타겟 이미지</h2>
+        <p>다음은 앱을 테스트하기 위한 타겟 이미지입니다.
+            <label id="dpi">DPI: 300</label>
+        </p>
+        <ul>
+            <li><img src="images/marker01.jpg" alt="타겟 이미지 1" width="290px"> <p>타겟 이미지 가로 폭 0.08m(290px)</p>
+            </li>
+            <li><img src="images/marker02.jpg" alt="타겟 이미지 2" width="290px"> <p>타겟 이미지 가로 폭 0.08m(290px)</p>
+            </li>
+            <li><img src="images/image5.png" alt="타겟 이미지 3" width="290px"> <p>타겟 이미지 가로 폭 0.08m(290px)</p>
+            </li>
+            <li><img src="images/astronaut.png" alt="타겟 이미지 4" width="254px"> <p>타겟 이미지 가로 폭 0.07m(254px)</p>
+            </li>
+        </ul>
+    </body>
+</html>
